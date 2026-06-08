@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sucursales — MATTEO Café Deli Market</title>
+  <meta name="description" content="Encontranos en Paternal (Espinosa 1997), Caballito (J.M. Moreno 124) y Palermo (Acuña de Figueroa 1264). Horarios y teléfonos.">
+  <meta name="theme-color" content="#231208">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="styles.css?v=20260607">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Ir al contenido</a>
+
+  <nav class="nav is-solid" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="MATTEO — inicio">
+        <span class="nav__logo-main">MATTEO</span>
+        <span class="nav__logo-sub">Café Deli Market</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="menu.html">Carta</a></li>
+        <li><a href="sucursales.html" aria-current="page">Sucursales</a></li>
+        <li><a href="index.html#promos">Promos</a></li>
+      </ul>
+      <a href="menu.html" class="btn btn--outline nav__cta" style="padding:.55rem 1.2rem;font-size:.78rem;">Ver Carta</a>
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Carta</a>
+    <a href="sucursales.html">Sucursales</a>
+    <a href="index.html#promos">Promos</a>
+  </div>
+
+  <main id="main">
+
+    <header class="hero-mini">
+      <div class="hero-mini__bg" aria-hidden="true"></div>
+      <div class="hero-mini__content container">
+        <p class="kicker kicker--light">Buenos Aires</p>
+        <h1 class="hero-mini__title">Encontranos</h1>
+      </div>
+    </header>
+
+    <section class="locs-page" aria-labelledby="locs-page-heading">
+      <div class="locs-page__inner">
+        <div class="section-header--center reveal" style="text-align:center;margin-bottom:0">
+          <p class="kicker">Tres locales en la ciudad</p>
+          <div class="divider divider--center"></div>
+          <h2 class="display-md" id="locs-page-heading">Tres barrios,<br><em style="font-family:var(--serif);font-style:italic;">siempre cerca</em>.</h2>
+        </div>
+
+        <!-- JS fills this; hardcoded fallback below -->
+        <div class="locs-page__grid" data-locs-full>
+
+          <!-- Paternal -->
+          <article class="loc-full reveal">
+            <div class="loc-full__head">
+              <h2 class="loc-full__barrio">Paternal</h2>
+              <p class="loc-full__address">Espinosa 1997</p>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__hours">
+              <h4>Horarios</h4>
+              <div class="loc-full__row"><span class="loc-full__row-day">Lunes — Viernes</span><span class="loc-full__row-time">7:30 — 19:30</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Sábados</span><span class="loc-full__row-time">7:30 — 19:30</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Domingos</span><span class="loc-full__row-time is-closed">Cerrado</span></div>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__actions">
+              <a href="tel:+541122505173" class="btn btn--outline">📞 11 2250 5173</a>
+              <a href="https://maps.google.com/?q=Espinosa+1997,Buenos+Aires" target="_blank" rel="noopener" class="btn btn--outline">🗺 Ver en mapa</a>
+            </div>
+          </article>
+
+          <!-- Caballito -->
+          <article class="loc-full reveal">
+            <div class="loc-full__head">
+              <h2 class="loc-full__barrio">Caballito</h2>
+              <p class="loc-full__address">José M. Moreno 124</p>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__hours">
+              <h4>Horarios</h4>
+              <div class="loc-full__row"><span class="loc-full__row-day">Lunes — Viernes</span><span class="loc-full__row-time">8:00 — 20:00</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Sábados</span><span class="loc-full__row-time">8:00 — 20:00</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Domingos</span><span class="loc-full__row-time">8:00 — 20:00</span></div>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__actions">
+              <a href="tel:+541173655796" class="btn btn--outline">📞 11 7365 5796</a>
+              <a href="https://maps.google.com/?q=Jose+M+Moreno+124,Buenos+Aires" target="_blank" rel="noopener" class="btn btn--outline">🗺 Ver en mapa</a>
+            </div>
+          </article>
+
+          <!-- Palermo -->
+          <article class="loc-full reveal">
+            <div class="loc-full__head">
+              <h2 class="loc-full__barrio">Palermo</h2>
+              <p class="loc-full__address">Acuña de Figueroa 1264</p>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__hours">
+              <h4>Horarios</h4>
+              <div class="loc-full__row"><span class="loc-full__row-day">Lunes — Viernes</span><span class="loc-full__row-time">7:30 — 19:00</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Sábados</span><span class="loc-full__row-time">8:00 — 16:00</span></div>
+              <div class="loc-full__row"><span class="loc-full__row-day">Domingos</span><span class="loc-full__row-time is-closed">Cerrado</span></div>
+            </div>
+            <div class="loc-full__divider"></div>
+            <div class="loc-full__actions">
+              <a href="tel:+541122505173" class="btn btn--outline">📞 11 2250 5173</a>
+              <a href="https://maps.google.com/?q=Acuna+de+Figueroa+1264,Buenos+Aires" target="_blank" rel="noopener" class="btn btn--outline">🗺 Ver en mapa</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- CTA bottom -->
+        <div style="text-align:center;margin-top:3rem;" class="reveal">
+          <p style="font-size:.9rem;color:var(--ink-mute);margin-bottom:1.25rem;">¿Querés recibir promos en tu mail?</p>
+          <a href="index.html#promos" class="btn btn--gold">Suscribirme a las promos</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" aria-label="Pie de página">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">MATTEO</p>
+        <p class="footer__tagline">Café Deli Market · Buenos Aires</p>
+      </div>
+      <nav class="footer__nav">
+        <h4>Carta</h4>
+        <ul>
+          <li><a href="menu.html#cat-desayunos">Desayunos</a></li>
+          <li><a href="menu.html#cat-sandwiches">Sándwiches</a></li>
+          <li><a href="menu.html#cat-pasteleria">Pastelería</a></li>
+          <li><a href="menu.html#cat-cafeteria">Cafetería</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav">
+        <h4>Más</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#promos">Promos</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 MATTEO Café Deli Market. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/ScrollTrigger.min.js"></script>
+  <script defer src="lib/manifest.js?v=20260607"></script>
+  <script defer src="main.js?v=20260607"></script>
+</body>
+</html>

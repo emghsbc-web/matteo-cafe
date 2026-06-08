@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MATTEO Café Deli Market — Buenos Aires</title>
+  <meta name="description" content="Café de especialidad, deli casero y pastelería artesanal. Tres locales en Buenos Aires: Paternal, Caballito y Palermo.">
+  <meta name="theme-color" content="#231208">
+  <meta property="og:title" content="MATTEO Café Deli Market">
+  <meta property="og:description" content="Desayunos, almuerzos y pastelería artesanal en tres locales de Buenos Aires.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap">
+
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=20260607">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Ir al contenido</a>
+
+  <!-- Nav -->
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="MATTEO Café Deli Market — inicio">
+        <span class="nav__logo-main">MATTEO</span>
+        <span class="nav__logo-sub">Café Deli Market</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="menu.html">Carta</a></li>
+        <li><a href="sucursales.html">Sucursales</a></li>
+        <li><a href="#promos">Promos</a></li>
+      </ul>
+      <a href="menu.html" class="btn btn--ghost nav__cta" style="padding:.55rem 1.2rem;font-size:.78rem;">Ver Carta</a>
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="nav__mobile" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Carta</a>
+    <a href="sucursales.html">Sucursales</a>
+    <a href="#promos">Promos</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+    <section class="hero" aria-label="Bienvenido a MATTEO">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/hero.jpg" alt="" fetchpriority="high" loading="eager">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__grain"   aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="kicker kicker--light hero__kicker">Buenos Aires · Paternal · Caballito · Palermo</p>
+        <h1 class="hero__title">
+          El café que se convierte<br>en <em>ritual</em>.
+        </h1>
+        <p class="hero__sub">
+          Desayunos, almuerzos y pastelería artesanal.<br>
+          Tres locales en Buenos Aires.
+        </p>
+        <div class="hero__actions">
+          <a href="menu.html" class="btn btn--primary">Ver la Carta</a>
+          <a href="sucursales.html" class="btn btn--ghost">Nuestros Locales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ INTRO ══════════════════════════════ -->
+    <section class="intro" aria-labelledby="intro-heading">
+      <div class="intro__inner">
+        <div class="intro__text reveal">
+          <p class="kicker">Quiénes somos</p>
+          <div class="divider"></div>
+          <h2 class="intro__heading" id="intro-heading">Tres locales,<br>un solo sabor.</h2>
+          <p class="intro__body">
+            MATTEO nació de una idea simple: ofrecer un lugar donde el café sea bueno de verdad,
+            la comida sea casera y la pastelería llegue recién hecha. Desde entonces nos instalamos
+            en tres barrios de Buenos Aires, y los tres tienen la misma obsesión por los detalles.
+          </p>
+        </div>
+        <div class="intro__pillars stagger" aria-label="Nuestros valores">
+          <div class="pillar">
+            <div class="pillar__num" aria-hidden="true">01</div>
+            <h3 class="pillar__title">Ingredientes reales</h3>
+            <p class="pillar__desc">Seleccionamos cada ingrediente con el mismo cuidado que le ponemos al café.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar__num" aria-hidden="true">02</div>
+            <h3 class="pillar__title">Sabor de siempre</h3>
+            <p class="pillar__desc">Recetas propias que evolucionan pero nunca pierden lo esencial.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar__num" aria-hidden="true">03</div>
+            <h3 class="pillar__title">Tu barrio, tu lugar</h3>
+            <p class="pillar__desc">Tres locales distintos, la misma calidez en cada mesa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ STATS ══════════════════════════════ -->
+    <section class="stats reveal-fade" aria-label="En números">
+      <div class="stats__inner">
+        <div class="stat">
+          <div class="stat__num" data-count-to="3" aria-label="3">3</div>
+          <p class="stat__label">Sucursales</p>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count-to="80" aria-label="Más de 80">80<span style="font-size:.55em;vertical-align:middle">+</span></div>
+          <p class="stat__label">Ítems en carta</p>
+        </div>
+        <div class="stat">
+          <div class="stat__num" aria-label="7 a 20 hs">7–20</div>
+          <p class="stat__label">Horario de apertura</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ DESTACADOS ════════════════════════════ -->
+    <section class="featured" aria-labelledby="featured-heading">
+      <div class="section-header reveal">
+        <p class="kicker">De la carta</p>
+        <div class="divider"></div>
+        <h2 class="display-md" id="featured-heading">Lo que más nos piden</h2>
+      </div>
+      <!-- Items hardcoded for no-JS + filled/replaced by JS from manifest -->
+      <div class="featured__grid stagger" data-featured aria-label="Platos destacados">
+        <article class="card">
+          <div class="card__img"><img src="assets/img/croque.jpg" alt="Croque Monsieur con papas" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">Croque Monsieur</h3>
+            <p class="card__desc">Con papas fritas</p>
+            <span class="card__price">$10.620</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Bacon con papas" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">Hamburguesa Bacon</h3>
+            <p class="card__desc">Con papas fritas</p>
+            <span class="card__price">$18.120</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/ensalada.jpg" alt="Ensalada Matteo" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">Ensalada Matteo</h3>
+            <p class="card__desc">Nuestra ensalada de autor</p>
+            <span class="card__price">$15.000</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/tostada.jpg" alt="French Toast" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">French Toast</h3>
+            <p class="card__desc">Clásico del desayuno</p>
+            <span class="card__price">$7.500</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/pastry.jpg" alt="NY Roll Pistacho" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">NY Roll Pistacho</h3>
+            <p class="card__desc">Pastelería artesanal</p>
+            <span class="card__price">$7.500</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Cheesecake Clásica" loading="lazy" decoding="async"></div>
+          <div class="card__body">
+            <h3 class="card__name">Cheesecake Clásica</h3>
+            <p class="card__desc">Horneada en el local</p>
+            <span class="card__price">$11.250</span>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+        <a href="menu.html" class="btn btn--outline">Ver carta completa →</a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PROMOS ════════════════════════════ -->
+    <section class="promos" id="promos" aria-labelledby="promos-heading">
+      <div class="promos__inner">
+        <div class="promos__text reveal">
+          <p class="kicker">Novedades</p>
+          <div class="divider"></div>
+          <h2 class="promos__title" id="promos-heading">
+            Suscribite a las<br><em style="font-family:var(--serif);font-style:italic;">promos de MATTEO</em>.
+          </h2>
+          <p class="promos__desc">
+            Descuentos especiales, menús del día y novedades de la carta directamente en tu casilla. Sin spam, solo lo bueno.
+          </p>
+          <div class="promos__form-wrap" style="margin-top:2rem;">
+            <form data-promo-form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Formulario de suscripción">
+              <div class="form-row">
+                <label for="promo-email" class="sr-only">Tu email</label>
+                <input
+                  type="email" id="promo-email" name="email"
+                  class="form-input" placeholder="tu@email.com"
+                  required autocomplete="email"
+                >
+                <button type="submit" class="btn btn--gold">Suscribirme</button>
+              </div>
+            </form>
+            <div data-form-success class="form-success" aria-live="polite">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="9" stroke="#C9A564" stroke-width="1.5"/>
+                <path d="M6 10l2.5 2.5L14 7" stroke="#C9A564" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>¡Listo! Te avisamos de todas las promos.</span>
+            </div>
+            <p class="promos__note">Sin spam. Te podés dar de baja cuando quieras.</p>
+          </div>
+        </div>
+        <div class="promos__img-col reveal">
+          <img src="assets/img/cafe-ambience.jpg" alt="Interior de MATTEO Café" loading="lazy" decoding="async"
+               style="border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 20px 60px rgba(35,18,8,0.15);">
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════ SUCURSALES ═══════════════════════════════ -->
+    <section class="locs-preview" aria-labelledby="locs-heading">
+      <div class="section-header reveal">
+        <p class="kicker">Dónde encontrarnos</p>
+        <div class="divider"></div>
+        <h2 class="display-md" id="locs-heading">Tres barrios, <em style="font-family:var(--serif);font-style:italic;">siempre cerca</em>.</h2>
+      </div>
+      <!-- Hardcoded fallback, replaced by JS -->
+      <div class="locs-preview__grid" data-locs-preview aria-label="Sucursales">
+        <div class="loc-card">
+          <h3 class="loc-card__barrio">Paternal</h3>
+          <p class="loc-card__address">Espinosa 1997</p>
+          <div class="loc-card__hours">
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Lunes — Viernes</span><span class="loc-card__hours-time">7:30 — 19:30</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Sábados</span><span class="loc-card__hours-time">7:30 — 19:30</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Domingos</span><span class="loc-card__hours-time is-closed">Cerrado</span></div>
+          </div>
+          <a href="tel:+541122505173" class="loc-card__phone">11 2250 5173</a>
+        </div>
+        <div class="loc-card">
+          <h3 class="loc-card__barrio">Caballito</h3>
+          <p class="loc-card__address">José M. Moreno 124</p>
+          <div class="loc-card__hours">
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Lunes — Viernes</span><span class="loc-card__hours-time">8:00 — 20:00</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Sábados</span><span class="loc-card__hours-time">8:00 — 20:00</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Domingos</span><span class="loc-card__hours-time">8:00 — 20:00</span></div>
+          </div>
+          <a href="tel:+541173655796" class="loc-card__phone">11 7365 5796</a>
+        </div>
+        <div class="loc-card">
+          <h3 class="loc-card__barrio">Palermo</h3>
+          <p class="loc-card__address">Acuña de Figueroa 1264</p>
+          <div class="loc-card__hours">
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Lunes — Viernes</span><span class="loc-card__hours-time">7:30 — 19:00</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Sábados</span><span class="loc-card__hours-time">8:00 — 16:00</span></div>
+            <div class="loc-card__hours-row"><span class="loc-card__hours-day">Domingos</span><span class="loc-card__hours-time is-closed">Cerrado</span></div>
+          </div>
+          <a href="tel:+541122505173" class="loc-card__phone">11 2250 5173</a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+        <a href="sucursales.html" class="btn btn--outline">Ver todas las sucursales →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">MATTEO</p>
+        <p class="footer__tagline">Café Deli Market · Buenos Aires</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación footer">
+        <h4>Menú</h4>
+        <ul>
+          <li><a href="menu.html#cat-desayunos">Desayunos</a></li>
+          <li><a href="menu.html#cat-sandwiches">Sándwiches</a></li>
+          <li><a href="menu.html#cat-hamburguesas">Hamburguesas</a></li>
+          <li><a href="menu.html#cat-pasteleria">Pastelería</a></li>
+          <li><a href="menu.html#cat-cafeteria">Cafetería</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Locales">
+        <h4>Sucursales</h4>
+        <ul>
+          <li><a href="sucursales.html">Paternal</a></li>
+          <li><a href="sucursales.html">Caballito</a></li>
+          <li><a href="sucursales.html">Palermo</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 MATTEO Café Deli Market. Todos los derechos reservados.</p>
+      <p class="footer__credits">
+        Fotos: <a href="assets/credits.json" target="_blank">Openverse CC</a>
+      </p>
+    </div>
+  </footer>
+
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/ScrollTrigger.min.js"></script>
+  <script defer src="lib/manifest.js?v=20260607"></script>
+  <script defer src="main.js?v=20260607"></script>
+</body>
+</html>

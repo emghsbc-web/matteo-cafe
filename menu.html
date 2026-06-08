@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta — MATTEO Café Deli Market</title>
+  <meta name="description" content="Nuestra carta completa: sándwiches, hamburguesas, tartas, desayunos, cafetería y pastelería artesanal.">
+  <meta name="theme-color" content="#231208">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="styles.css?v=20260607">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Ir al contenido</a>
+
+  <!-- Nav -->
+  <nav class="nav is-solid" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="MATTEO — inicio">
+        <span class="nav__logo-main">MATTEO</span>
+        <span class="nav__logo-sub">Café Deli Market</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="menu.html" aria-current="page">Carta</a></li>
+        <li><a href="sucursales.html">Sucursales</a></li>
+        <li><a href="index.html#promos">Promos</a></li>
+      </ul>
+      <a href="index.html#promos" class="btn btn--outline nav__cta" style="padding:.55rem 1.2rem;font-size:.78rem;">Promos</a>
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Carta</a>
+    <a href="sucursales.html">Sucursales</a>
+    <a href="index.html#promos">Promos</a>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero mini -->
+    <header class="hero-mini">
+      <div class="hero-mini__bg" aria-hidden="true"></div>
+      <div class="hero-mini__content container">
+        <p class="kicker kicker--light">MATTEO Café Deli Market</p>
+        <h1 class="hero-mini__title">Nuestra Carta</h1>
+      </div>
+    </header>
+
+    <!-- Filter bar -->
+    <div class="filter-bar" role="navigation" aria-label="Filtrar por categoría">
+      <div class="filter-bar__scroll" data-filter-bar>
+        <!-- Filled by JS; static fallback below -->
+        <button class="filter-btn is-active" data-filter="todos">Todo</button>
+        <button class="filter-btn" data-filter="promo">🍽️ Promo Almuerzo</button>
+        <button class="filter-btn" data-filter="sandwiches">🥪 Sándwiches</button>
+        <button class="filter-btn" data-filter="hamburguesas">🍔 Hamburguesas</button>
+        <button class="filter-btn" data-filter="tartas">🥗 Tartas y Ensaladas</button>
+        <button class="filter-btn" data-filter="desayunos">🍳 Desayunos</button>
+        <button class="filter-btn" data-filter="cafeteria">☕ Cafetería</button>
+        <button class="filter-btn" data-filter="bebidas">🥤 Bebidas</button>
+        <button class="filter-btn" data-filter="panes">🍞 Panes</button>
+        <button class="filter-btn" data-filter="pasteleria">🧁 Pastelería</button>
+      </div>
+    </div>
+
+    <!-- Menu content -->
+    <div class="menu-page">
+      <div class="menu-page__inner">
+        <div data-menu-container>
+
+          <!-- ── Hardcoded fallback (shown if JS disabled) ── -->
+          <section class="menu-cat" data-cat="promo" id="cat-promo">
+            <div class="menu-cat__header">
+              <span class="menu-cat__emoji">🍽️</span>
+              <h2 class="menu-cat__name">Promo Almuerzo</h2>
+            </div>
+            <div class="menu-grid">
+              <article class="card menu-card">
+                <div class="card__img"><span class="card__tag">Promo</span><img src="assets/img/omelette.jpg" alt="Promo Almuerzo con bebida" loading="lazy"></div>
+                <div class="card__body">
+                  <h3 class="card__name">Promo Almuerzo + Bebida</h3>
+                  <p class="card__desc">A elección: Omelette · Milanesa · Pollo · Cerdo · Fideos · Ensalada</p>
+                  <span class="card__price">$11.870</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="sandwiches" id="cat-sandwiches">
+            <div class="menu-cat__header">
+              <span class="menu-cat__emoji">🥪</span>
+              <h2 class="menu-cat__name">Sándwiches</h2>
+            </div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/croque.jpg" alt="Croque Monsieur" loading="lazy"></div><div class="card__body"><h3 class="card__name">Croque Monsieur</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$10.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/croque.jpg" alt="Croque Madame" loading="lazy"></div><div class="card__body"><h3 class="card__name">Croque Madame</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Ciabatta Vegetariana" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ciabatta Vegetariana</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$12.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Meatball Sándwich" loading="lazy"></div><div class="card__body"><h3 class="card__name">Meatball Sándwich</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$15.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Ciabatta de Pollo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ciabatta de Pollo</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$15.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Sándwich Criollo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Sándwich Criollo</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$19.370</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Ciabatta de Roast Beef" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ciabatta de Roast Beef</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$20.000</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="hamburguesas" id="cat-hamburguesas">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🍔</span><h2 class="menu-cat__name">Hamburguesas, Pizzas y Más</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tostada.jpg" alt="Bruschetta con Palta" loading="lazy"></div><div class="card__body"><h3 class="card__name">Bruschetta con Palta y Huevos</h3><p class="card__desc">Con cherry y huevos revueltos</p><span class="card__price">$12.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Veggie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Hamburguesa Veggie</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$12.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tostada.jpg" alt="Bruschetta Rúcula" loading="lazy"></div><div class="card__body"><h3 class="card__name">Bruschetta de Rúcula</h3><p class="card__desc">Con jamón crudo</p><span class="card__price">$12.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Clásica" loading="lazy"></div><div class="card__body"><h3 class="card__name">Hamburguesa Clásica</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$15.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pizza.jpg" alt="Pizza Individual" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pizza Individual</h3><p class="card__desc">Rúcula y jamón crudo</p><span class="card__price">$16.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Doble Cheeseburger" loading="lazy"></div><div class="card__body"><h3 class="card__name">Doble Cheeseburger</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$16.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Champi" loading="lazy"></div><div class="card__body"><h3 class="card__name">Hamburguesa Champi</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$16.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Nueva" loading="lazy"></div><div class="card__body"><h3 class="card__name">Hamburguesa Nueva</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$18.120</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/burger.jpg" alt="Hamburguesa Bacon" loading="lazy"></div><div class="card__body"><h3 class="card__name">Hamburguesa Bacon</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$18.120</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="tartas" id="cat-tartas">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🥗</span><h2 class="menu-cat__name">Tartas y Ensaladas</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tarta.jpg" alt="Tarta Cebolla" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tarta Cebolla Caramelizada</h3><p class="card__desc">Con verdes frescos</p><span class="card__price">$10.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tarta.jpg" alt="Tarta Espinaca" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tarta Espinaca</h3><p class="card__desc">Salsa blanca, queso, con verdes</p><span class="card__price">$10.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tarta.jpg" alt="Tarta Calabaza" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tarta de Calabaza</h3><p class="card__desc">Con queso y verdes</p><span class="card__price">$10.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/wrap.jpg" alt="Wrap Caesar" loading="lazy"></div><div class="card__body"><h3 class="card__name">Wrap Caesar</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$13.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/ensalada.jpg" alt="Ensalada Caesar" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ensalada Caesar</h3><p class="card__desc">Fresca y clásica</p><span class="card__price">$15.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/ensalada.jpg" alt="Ensalada Matteo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ensalada Matteo</h3><p class="card__desc">Nuestra ensalada de autor</p><span class="card__price">$15.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/wrap.jpg" alt="Wrap Matteo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Wrap Matteo</h3><p class="card__desc">Con verdes frescos</p><span class="card__price">$16.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/wrap.jpg" alt="Wrap Pollo Barbacoa" loading="lazy"></div><div class="card__body"><h3 class="card__name">Wrap Pollo Barbacoa</h3><p class="card__desc">&nbsp;</p><span class="card__price">$16.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/wrap.jpg" alt="Wrap Braseado" loading="lazy"></div><div class="card__body"><h3 class="card__name">Wrap Braseado</h3><p class="card__desc">Con papas fritas</p><span class="card__price">$17.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/ensalada.jpg" alt="Ensalada Caesar con Pollo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ensalada Caesar con Pollo</h3><p class="card__desc">&nbsp;</p><span class="card__price">$18.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/ensalada.jpg" alt="Ensalada Matteo con Pollo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Ensalada Matteo con Pollo</h3><p class="card__desc">&nbsp;</p><span class="card__price">$18.750</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="desayunos" id="cat-desayunos">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🍳</span><h2 class="menu-cat__name">Desayunos y Meriendas</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tostada.jpg" alt="Tostadas Caseras" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tostadas Caseras</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/tostada.jpg" alt="French Toast" loading="lazy"></div><div class="card__body"><h3 class="card__name">French Toast</h3><p class="card__desc">&nbsp;</p><span class="card__price">$7.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Medialuna con Jamón y Queso" loading="lazy"></div><div class="card__body"><h3 class="card__name">Medialuna con Jamón y Queso</h3><p class="card__desc">2 unidades</p><span class="card__price">$7.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Tostado de Campo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tostado de Campo</h3><p class="card__desc">Jamón y queso</p><span class="card__price">$8.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Tostado Árabe" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tostado Árabe</h3><p class="card__desc">Jamón y queso</p><span class="card__price">$8.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Tostado Jamón y Queso" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tostado Jamón y Queso</h3><p class="card__desc">½ porción</p><span class="card__price">$8.120</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-1.jpg" alt="Yogurt con Frutos Rojos" loading="lazy"></div><div class="card__body"><h3 class="card__name">Yogurt con Frutos Rojos</h3><p class="card__desc">Con granola artesanal</p><span class="card__price">$9.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/omelette.jpg" alt="Huevos Revueltos" loading="lazy"></div><div class="card__body"><h3 class="card__name">Huevos Revueltos</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-3.jpg" alt="Tostado Miga" loading="lazy"></div><div class="card__body"><h3 class="card__name">Tostado Miga</h3><p class="card__desc">Jamón y queso</p><span class="card__price">$11.870</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="cafeteria" id="cat-cafeteria">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">☕</span><h2 class="menu-cat__name">Cafetería</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/coffee-1.jpg" alt="Té Negro o Inti Zen" loading="lazy"></div><div class="card__body"><h3 class="card__name">Té Negro o Inti Zen</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Submarino" loading="lazy"></div><div class="card__body"><h3 class="card__name">Submarino</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/coffee-1.jpg" alt="Café Chico" loading="lazy"></div><div class="card__body"><h3 class="card__name">Café Chico</h3><p class="card__desc">A elección</p><span class="card__price">$5.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Café Frío" loading="lazy"></div><div class="card__body"><h3 class="card__name">Café Frío</h3><p class="card__desc">Cold brew estilo</p><span class="card__price">$6.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Café Saborizado Grande" loading="lazy"></div><div class="card__body"><h3 class="card__name">Café Saborizado Grande</h3><p class="card__desc">A elección</p><span class="card__price">$7.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Café Frío Saborizado" loading="lazy"></div><div class="card__body"><h3 class="card__name">Café Frío Saborizado</h3><p class="card__desc">A elección</p><span class="card__price">$8.750</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="bebidas" id="cat-bebidas">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🥤</span><h2 class="menu-cat__name">Bebidas</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Aquarius 500ml" loading="lazy"></div><div class="card__body"><h3 class="card__name">Aquarius 500 ml</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.370</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cafe-latte.jpg" alt="Coca-Cola en Lata" loading="lazy"></div><div class="card__body"><h3 class="card__name">Coca-Cola en Lata</h3><p class="card__desc">Línea completa</p><span class="card__price">$3.750</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="panes" id="cat-panes">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🍞</span><h2 class="menu-cat__name">Panes Enteros</h2></div>
+            <div class="menu-grid">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Pan Blanco" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pan Blanco</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Pan Negro con Semillas" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pan Negro con Semillas</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Pan Negro con Frutos Secos" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pan Negro con Frutos Secos</h3><p class="card__desc">&nbsp;</p><span class="card__price">$7.500</span></div></article>
+            </div>
+          </section>
+
+          <section class="menu-cat" data-cat="pasteleria" id="cat-pasteleria">
+            <div class="menu-cat__header"><span class="menu-cat__emoji">🧁</span><h2 class="menu-cat__name">Pastelería</h2></div>
+            <div class="menu-grid stagger">
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Medialuna" loading="lazy"></div><div class="card__body"><h3 class="card__name">Medialuna</h3><p class="card__desc">&nbsp;</p><span class="card__price">$1.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Scon Dulce" loading="lazy"></div><div class="card__body"><h3 class="card__name">Scon Dulce</h3><p class="card__desc">&nbsp;</p><span class="card__price">$2.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Budín" loading="lazy"></div><div class="card__body"><h3 class="card__name">Budín</h3><p class="card__desc">1 unidad</p><span class="card__price">$3.120</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfajorcito de Chocolate" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfajorcito de Chocolate</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.120</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfajorcito de Nuez" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfajorcito de Nuez</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.120</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfacoco con Dulce de Leche" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfacoco c/ Dulce de Leche</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Cookie Vainilla y Chips" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cookie Vainilla y Chips</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfajor de Cookie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfajor de Cookie</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Pepa XL de Batata" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pepa XL de Batata</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Pepa XL de Membrillo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pepa XL de Membrillo</h3><p class="card__desc">&nbsp;</p><span class="card__price">$3.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/food-2.jpg" alt="Croissant" loading="lazy"></div><div class="card__body"><h3 class="card__name">Croissant</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="NY Roll Clásico" loading="lazy"></div><div class="card__body"><h3 class="card__name">NY Roll Clásico</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfajor XL de Chocolate" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfajor XL Chocolate</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Cuadrado de Manzana" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cuadrado de Manzana</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Alfajor XL de Nuez" loading="lazy"></div><div class="card__body"><h3 class="card__name">Alfajor XL de Nuez</h3><p class="card__desc">&nbsp;</p><span class="card__price">$4.620</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Cookie Red Velvet" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cookie Red Velvet</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.000</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Pan de Chocolate" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pan de Chocolate</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Cookie Rellena DdL" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cookie Rellena DdL</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.600</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Lingote de Brownie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Lingote de Brownie</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.600</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Pasta Frola" loading="lazy"></div><div class="card__body"><h3 class="card__name">Pasta Frola</h3><p class="card__desc">&nbsp;</p><span class="card__price">$5.800</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Lemon Pie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Lemon Pie</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Biscottis" loading="lazy"></div><div class="card__body"><h3 class="card__name">Biscottis</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Rol de Canela" loading="lazy"></div><div class="card__body"><h3 class="card__name">Rol de Canela</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Cookie Rellena Nutella" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cookie Rellena Nutella</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="Scon de Queso" loading="lazy"></div><div class="card__body"><h3 class="card__name">Scon de Queso</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Cookie Rellena Pistacho" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cookie Rellena Pistacho</h3><p class="card__desc">&nbsp;</p><span class="card__price">$6.870</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="NY Roll Pistacho" loading="lazy"></div><div class="card__body"><h3 class="card__name">NY Roll Pistacho</h3><p class="card__desc">&nbsp;</p><span class="card__price">$7.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/pastry.jpg" alt="NY Roll Nutella" loading="lazy"></div><div class="card__body"><h3 class="card__name">NY Roll Nutella</h3><p class="card__desc">&nbsp;</p><span class="card__price">$7.500</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Chocotorta" loading="lazy"></div><div class="card__body"><h3 class="card__name">Chocotorta</h3><p class="card__desc">&nbsp;</p><span class="card__price">$8.750</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/brownie.jpg" alt="Torta Brownie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Torta Brownie</h3><p class="card__desc">Porción</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Oreo" loading="lazy"></div><div class="card__body"><h3 class="card__name">Oreo</h3><p class="card__desc">Torta de Oreo</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Carrot Cake" loading="lazy"></div><div class="card__body"><h3 class="card__name">Carrot Cake</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Torta Bruce" loading="lazy"></div><div class="card__body"><h3 class="card__name">Torta Bruce</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Red Velvet" loading="lazy"></div><div class="card__body"><h3 class="card__name">Red Velvet</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Key Lime Pie" loading="lazy"></div><div class="card__body"><h3 class="card__name">Key Lime Pie</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.250</span></div></article>
+              <article class="card menu-card"><div class="card__img"><img src="assets/img/cheesecake.jpg" alt="Cheesecake Clásica" loading="lazy"></div><div class="card__body"><h3 class="card__name">Cheesecake Clásica</h3><p class="card__desc">&nbsp;</p><span class="card__price">$11.250</span></div></article>
+            </div>
+          </section>
+
+        </div><!-- /data-menu-container -->
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">MATTEO</p>
+        <p class="footer__tagline">Café Deli Market · Buenos Aires</p>
+      </div>
+      <nav class="footer__nav">
+        <h4>Sucursales</h4>
+        <ul>
+          <li><a href="sucursales.html">Paternal — Espinosa 1997</a></li>
+          <li><a href="sucursales.html">Caballito — J.M. Moreno 124</a></li>
+          <li><a href="sucursales.html">Palermo — Acuña de Figueroa 1264</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav">
+        <h4>Más</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#promos">Promos</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 MATTEO Café Deli Market.</p>
+      <p class="footer__credits"><a href="assets/credits.json" target="_blank">Créditos de fotos</a></p>
+    </div>
+  </footer>
+
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/ScrollTrigger.min.js"></script>
+  <script defer src="lib/manifest.js?v=20260607"></script>
+  <script defer src="main.js?v=20260607"></script>
+</body>
+</html>
